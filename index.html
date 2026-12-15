@@ -1,51 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Home | Ethiopian Restaurant</title>
+
+    <!-- 1. Google Font first -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- 2. Your stylesheet second -->
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>WELLCOME TO EHIOPIAN RESTAURANT </h1>
-    <P>Discover the delicious taste of traditional Ethiopian foods </P>
-    <nav>
-        <a href="index.html">Home</a>
-       <a href="menu.html">Menu</a>
-       <a href="contact.html">Contact</a>
-    </nav>
+    <body>
+    <body>
+    <header class="site-header">
+        <a class="logo" href="index.html">Ethiopian Restaurant</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Welcome to Ethiopian Restaurant</h1>
+        <p class="tagline">Discover the delicious taste of traditional Ethiopian foods</p>
+        <a class="btn" href="menu.html">See our menu</a>
+    </div>
+
     <main>
-    <h2>service that we provide on our restaurant </h2>
-    <p> wellcome to  ethiopian!
-        we serve delcious traditional Ethiopian foods Prepared with fresh and unique ingredient and add some  love.
-    </p>
-    <h2> Our traditional Food </h2>
-    <p> Please enjoy our popular traditional dishes 
-        such as: injera , Doro wot , Tibs and Shiro and so on...
-        <h2> Our Popular Tradtional Foods </h2>
-        <ul>
-            <li> injera</li>
-            <li> kocho </li>
-            <li>Doro wot</li>
-            <li>shiro</li>
-            <li>Tibs</li>
-            <li>Kitfo</li>
-            <li>firfir</li>
-            <li>Misir wot</li>
-            <li>Gomen</li>
-        </ul>
-    </p>
-<h2> our special injera </h2>
-<img src="images/injera.jpg" alt="Tradtional Ethiopian injera served with different wots">
-<h2>some videos about prepare ethiopian food</h2>
-<iframe width="560" height="315"
- src="https://www.youtube.com/embed/Mn-lGu2PfM4?si=MXxWqnlHR5LOKIjJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+        <section>
+    <main>
+        <section>
+            <h2>Services that we provide in our restaurant</h2>
+            <p>Welcome to Ethiopian Restaurant! We serve delicious traditional Ethiopian
+               foods prepared with fresh and unique ingredients, and we add some love.</p>
+        </section>
 
-</iframe>
+        <section>
+            <h2>Our traditional food</h2>
+            <p>Please enjoy our popular traditional dishes such as injera, Doro wot,
+               Tibs, Shiro and so on...</p>
 
-</main>
-<footer>
-    <p>&copy; 2026 Ethiopian restaurant.</p>
-    contact us : <a href="mailto:ethiopianresturant@gmail.com"> send us email</a>
-</footer>
+            <h2>Our popular traditional foods</h2>
+           <ul class="cards">
+    <li class="card">Injera <span class="badge">Top</span></li>
+    <li class="card">Kocho</li>
+    <li class="card">Doro wot <span class="badge">New</span></li>
+    <li class="card">Shiro</li>
+    <li class="card">Tibs</li>
+    <li class="card">Kitfo</li>
+    <li class="card">Firfir</li>
+    <li class="card">Misir wot</li>
+    <li class="card">Gomen</li>
+</ul>
+        </section>
+
+        <section>
+            <h2>Our special injera</h2>
+            <img src="images/injera.jpg" alt="Traditional Ethiopian injera served with different wots" class="food-image">
+        </section>
+
+        <section>
+            <h2>Some videos about preparing Ethiopian food</h2>
+            <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/Mn-lGu2PfM4?si=MXxWqnlHR5LOKIjJ"
+        title="YouTube video player" allowfullscreen></iframe>
+</div>
+            
+        </section>
+    </main>
+
+    <footer id="site-footer">
+        <p>&copy; 2026 Ethiopian Restaurant.</p>
+        <p>Contact us: <a href="mailto:ethiopianresturant@gmail.com">Send us an email</a></p>
+    </footer>
 </body>
-</html>
